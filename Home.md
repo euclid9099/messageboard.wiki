@@ -1,4 +1,4 @@
-# Docomentation
+# Documentation
 
 This project was done in one semester of software engineering lessons. The aim was to provide an API for _something_, with atleast the CRUD (create, read, update, delete) operations as well as a health status. Anything done with the API should be represented in some sort of persistent storage.
 
