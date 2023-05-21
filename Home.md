@@ -16,7 +16,7 @@ One clients technology was given, as said I used WPF and C# as programming langu
 
 The other client was again very interesting. Seeing how most of my tech-stack was already written in Rust, i decided I should learn/write some rust myself. I used the new [leptos framework](https://github.com/leptos-rs/leptos), a web-framework for fine-grained reactivity, where you write in Rust. Luckily I could transfer some knowledge of react to at least the framework. Documentation was well, but (as before), there were few users asking questions on stackoverflow. Thanks to a welcoming discord server, I still found my way around.
 
-## [Setup]()
+## [Installation & Setup]()
 
 ## [Usage]()
 
