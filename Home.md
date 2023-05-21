@@ -1,0 +1,23 @@
+# Docomentation
+
+This project was done in one semester of software engineering lessons. The aim was to provide an API for _something_, with atleast the CRUD (create, read, update, delete) operations as well as a health status. Anything done with the API should be represented in some sort of persistent storage.
+
+Additionally, we should provide 2 Clients: one using [WPF](https://de.wikipedia.org/wiki/Windows_Presentation_Foundation), and another one using any web technology we want.
+
+## Tech Stack
+
+My Tech stack was chosen based on ~~bad ideas~~ what would teach me the most.
+
+As database I used [SurrealDB](https://surrealdb.com/), a _"next generation serverless database"_ written in Rust. It was actually quite interesting, and I can see myself using it in the future. SurrealQL provides several interesting features, among others permissions directly in the database as well as direct API access (which could have saved me some work if an API wasn't required 😅).
+
+For my server I used [deno](https://deno.com/runtime), a _"modern runtime for JS and TS"_, again written in Rust. As language to write my server, I used the natively supported [typescript](https://www.typescriptlang.org/), a superset of javascript with really extensive type hinting. This was interesting to work with, as documentation was (compared to Node + express) limited, but I nonetheless hope to work with this again, as deno avoids huge node_modules.
+
+One clients technology was given, as said I used WPF and C# as programming language
+
+The other client was again very interesting. Seeing how most of my tech-stack was already written in Rust, i decided I should learn/write some rust myself. I used the new [leptos framework](https://github.com/leptos-rs/leptos), a web-framework for fine-grained reactivity, where you write in Rust. Luckily I could transfer some knowledge of react to at least the framework. Documentation was well, but (as before), there were few users asking questions on stackoverflow. Thanks to a welcoming discord server, I still found my way around.
+
+## [Setup]()
+
+## [Usage]()
+
+## [Results]()
