@@ -27,7 +27,7 @@ Following are several steps each for installation and afterwards deployment
 1. import all the surrealql files into your database (all the files in the [/DB/](https://github.com/euclid9099/messageboard/tree/main/DB)). Windows users like me can find a batch-file doing this one by one for you. Linux users can at least use the order in this, maybe you can use the file itself too.
 1. Install deno ([link](https://deno.com/manual/getting_started/installation))
 1. Install trunk ([link](https://leptos-rs.github.io/leptos/02_getting_started.html))
-1. Make sure you have 
+1. Install Visual Studio with .NET desktop development workload ([link](https://learn.microsoft.com/en-us/visualstudio/get-started/csharp/tutorial-wpf?view=vs-2022))
 
 ### Setup
 
@@ -35,9 +35,23 @@ Following are several steps each for installation and afterwards deployment
 1. in [/server/helper.ts](https://github.com/euclid9099/messageboard/blob/main/server/helper.ts), change the db_url field to your db adress.
 1. start up deno (```<project-root>/server# deno run app.ts```)
 1. accept all connections deno request (one to surrealdb, one outgoing)
-1. in [/leptos-client/lib.rs](https://github.com/euclid9099/messageboard/blob/main/leptos-client/src/lib.rs), change DEFAULT_API_URL to your api adress.
+1. in [/leptos-client/lib.rs](https://github.com/euclid9099/messageboard/blob/main/leptos-client/src/lib.rs), change DEFAULT_API_URL to your API adress.
 1. start up leptos (```<project-root>/leptos-client# trunk serve```)
+1. in [/WPFClient/WPFClient/MainWindow.xaml.cs](https://github.com/euclid9099/messageboard/blob/main/WPFClient/WPFClient/MainWindow.xaml.cs), change api to your API adress.
+1. launch the WPF client
 
 ## Usage
+
+Once launched, you can use the WPF-client directly as windows executable. This client allows you to login, read posts and create posts. You can also like or dislike posts, and reload them at any time to show acurate impression-ratings or edited posts.
+
+Via the website given in the terminal after ```trunk serve```, you can visit the webclient. This is intended to provide all the functionality, since it's easiest to distribute and doesn't require any download from sketchy sites.
+
+The webclient allows you to both login with existing credentials, and register new accounts. Once logged in, you can logout at any time. Login tokens are stored, so as long as they are still valid (2h), they will be reloaded from cookies, even after leaving the site.
+
+Most importantly, you can again view posts made by other users. There is also a button to create your own posts - no matter if you are logged in or not. You can also leave impressions on posts, in form of likes, dislikes (mutually exclusive), and responses. responses can be nested unlimited, though there is a reasonable limit in how responses can be represented.
+
+the webclient also shows users. If you are logged in, you will see a tab "self" in your navigation bar. This leads to your own user. Even if not, you can click on any author of a post - these are links - and it will take you to their user page. Every user has a profile picture (link which has to end in one of the common image format extensions), an about me (limited to 250 characters) as well as followers and people they themselves are following. If you are logged in and viewing your own page, you can edit both profile picture and about text. Even when viewing some stranger, any logged in user can click a button to follow them.
+
+### API
 
 ## Results
