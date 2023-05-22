@@ -136,3 +136,11 @@ struct Post {
 ```
 
 ## Results
+
+In total I was quite satisfied with my results. While the final results was not too overwhelming (especially in terms of design, truly not an artist), there were a lot of things I learned with this project. I am especially happy with having used SurrealDB. I like many concepts, and the functionality it provides all around. If possible, I'd like to work with it again in the future. There were also no big issues with any other of my components. I liked working with deno, for it has several nice security points, and native TypeScript support. Leptos is really fancy too, with how fast it (claims to be) is, and also some similiarities to other web-frameworks. I also wanted to use rust for quite some time, since it's a continiuously rising language, and most loved since many years.
+
+I also feel like the project itself could be developed further, as the foundation is quite well done. Potential future ideas include:
+- [ ] File upload for account icon and to include them in posts.
+- [ ] using followers in some way, e.g. filtering posts for people you follow.
+- [ ] integrating websockets for live-updating posts without constant manual reloading
+- [ ] recommendation algorithms, instead of just ordered by time.
