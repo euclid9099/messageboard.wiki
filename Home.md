@@ -54,4 +54,9 @@ the webclient also shows users. If you are logged in, you will see a tab "self" 
 
 ### API
 
+|Method|url|headers|body|response|
+|-|-|-|-|-|
+|```GET```|```/```|None|None|```{"status": "ok", "links":{"login": "<url>/login", "signup": "<url>/signup", "users": "<url>/users", "posts": "<url>/posts", }}```|
+|```POST```|```/login```|```Content-Type: application/json```|```{"username": "<username>", "password": "<password>"}```|```{"message": "ok", "content":{"token": "<token>"}}```|
+
 ## Results
