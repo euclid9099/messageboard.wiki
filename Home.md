@@ -54,29 +54,28 @@ the webclient also shows users. If you are logged in, you will see a tab "self" 
 
 ### API
 
-|Method|url|notes|body|response|
-|-|-|-|-|-|
-|```GET```|```/```|health report, home page|None|HomeReply|
-|```POST```|```/login```|login with username and password|```{"username": "<username>", "password": "<password>"}```|ApiReply\<ApiToken>|
-|```POST```|```/signup```|register with username and password|```{"username": "<username>", "password": "<password>"}```|ApiReply\<ApiToken>|
+|Method|url|notes|body|response|Authorization (Token)|
+|-|-|-|-|-|-|
+|```GET```|```/```|health report, home page|None|HomeReply|no|
+|```POST```|```/login```|login with username and password|```{"username": "<username>", "password": "<password>"}```|ApiReply\<ApiToken>|no|
+|```POST```|```/signup```|register with username and password|```{"username": "<username>", "password": "<password>"}```|ApiReply\<ApiToken>|no|
 ||||||
-|```GET```|```/posts```|get all posts|None|ApiReply<DBReply<Post[]>>|
-|```POST```|```/posts```|create a post|```{"message": "<post message"}```|ApiReply<DBReply<Post[]>>|
-|```PATCH```|```/posts```|edit a post|```{"message": "<new message"}```|ApiReply<DBReply<Post[]>>|
-|```DELETE```|```/posts```|delete a post|None|ApiReply|
-|```POST```|```/posts```|create a post|```{"message": "<post message"}```|ApiReply<DBReply<Post[]>>|
-|```GET```|```/posts/<id>```|get one post|None|ApiReply<DBReply<Post[]>>|
-|```POST```|```/posts/<id>/like```|like a post|None|ApiReply|
-|```POST```|```/posts/<id>/dislike```|dislike a post|None|ApiReply|
+|```GET```|```/posts```|get all posts|None|ApiReply<DBReply<Post[]>>|no|
+|```POST```|```/posts```|create a post|```{"message": "<post message"}```|ApiReply<DBReply<Post[]>>|optional|
+|```PATCH```|```/posts```|edit a post|```{"message": "<new message"}```|ApiReply<DBReply<Post[]>>|required|
+|```DELETE```|```/posts```|delete a post|None|ApiReply|required|
+|```GET```|```/posts/<id>```|get one post|None|ApiReply<DBReply<Post[]>>|no|
+|```POST```|```/posts/<id>/like```|like a post|None|ApiReply|required|
+|```POST```|```/posts/<id>/dislike```|dislike a post|None|ApiReply|required|
 ||||||
-|```GET```|```/users```|get all users|None|ApiReply<DBReply<User[]>>|
-|```GET```|```/users/<id>```|get one users|None|ApiReply<DBReply<User[]>>|
-|```PATCH```|```/users/<id>```|edit one user|Partial\<User>|ApiReply<DBReply<User[]>>|
-|```DELETE```|```/users/<id>```|delete one user|None|ApiReply<>|
-|```GET```|```/users/<id>/followers```|get all followers for one user|None|ApiReply<DBReply<User[]>>|
-|```GET```|```/users/<id>/following```|get all users one user is following|None|ApiReply<DBReply<User[]>>|
-|```POST```|```/users/<id>/follow```|unfollow one user|None|ApiReply|
-|```POST```|```/users/<id>/unfollow```|follow one user|None|ApiReply|
+|```GET```|```/users```|get all users|None|ApiReply<DBReply<User[]>>|no|
+|```GET```|```/users/<id>```|get one users|None|ApiReply<DBReply<User[]>>|no|
+|```PATCH```|```/users/<id>```|edit one user|Partial\<User>|ApiReply<DBReply<User[]>>|required|
+|```DELETE```|```/users/<id>```|delete one user|None|ApiReply<>|required|
+|```GET```|```/users/<id>/followers```|get all followers for one user|None|ApiReply<DBReply<User[]>>|no|
+|```GET```|```/users/<id>/following```|get all users one user is following|None|ApiReply<DBReply<User[]>>|no|
+|```POST```|```/users/<id>/follow```|unfollow one user|None|ApiReply|required|
+|```POST```|```/users/<id>/unfollow```|follow one user|None|ApiReply|required|
 
 ### Models
 
