@@ -106,7 +106,7 @@ struct ApiToken {
 ```
 
 User is the datatype of any user (really surprising).
-```rust
+```rs
 struct UserInfo {
     id: String,
     username: Option<String>,
@@ -115,7 +115,7 @@ struct UserInfo {
     profile_picture: Option<String>,
     followers: Option<u32>,
     following: Option<u32>,
-    pub you_follow: bool, //defaults to false
+    you_follow: bool, //defaults to false
 }
 ```
 
