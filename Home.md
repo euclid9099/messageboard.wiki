@@ -16,8 +16,27 @@ One clients technology was given, as said I used WPF and C# as programming langu
 
 The other client was again very interesting. Seeing how most of my tech-stack was already written in Rust, i decided I should learn/write some rust myself. I used the new [leptos framework](https://github.com/leptos-rs/leptos), a web-framework for fine-grained reactivity, where you write in Rust. Luckily I could transfer some knowledge of react to at least the framework. Documentation was well, but (as before), there were few users asking questions on stackoverflow. Thanks to a welcoming discord server, I still found my way around.
 
-## [Installation & Setup]()
+## Installation & Setup
 
-## [Usage]()
+Following are several steps each for installation and afterwards deployment
 
-## [Results]()
+### Installation
+
+1. Clone this repo from github
+1. Install SurrealDB ([link](https://surrealdb.com/install))
+1. import all the surrealql files into your database (all the files in the [/DB/](https://github.com/euclid9099/messageboard/tree/main/DB)). Windows users like me can find a batch-file doing this one by one for you. Linux users can at least use the order in this, maybe you can use the file itself too.
+1. Install deno ([link](https://deno.com/manual/getting_started/installation))
+1. Install trunk ([link](https://leptos-rs.github.io/leptos/02_getting_started.html))
+
+### Setup
+
+1. start up SurrealDB (```surreal start --log trace --user <root> --pass <root> file:mydatabase.db```)
+1. in [/server/helper.ts](https://github.com/euclid9099/messageboard/blob/main/server/helper.ts), change the db_url field to your db adress.
+1. start up deno (```<project-root>/server# deno run app.ts```)
+1. accept all connections deno request (one to surrealdb, one outgoing)
+1. in [/leptos-client/lib.rs](https://github.com/euclid9099/messageboard/blob/main/leptos-client/src/lib.rs), change DEFAULT_API_URL to your api adress.
+1. start up leptos (```<project-root>/leptos-client# trunk serve```)
+
+## Usage
+
+## Results
