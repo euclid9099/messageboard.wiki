@@ -74,8 +74,8 @@ the webclient also shows users. If you are logged in, you will see a tab "self" 
 |```DELETE```|```/users/<id>```|delete one user|None|ApiReply<>|required|
 |```GET```|```/users/<id>/followers```|get all followers for one user|None|ApiReply<DBReply<User[]>>|no|
 |```GET```|```/users/<id>/following```|get all users one user is following|None|ApiReply<DBReply<User[]>>|no|
-|```POST```|```/users/<id>/follow```|unfollow one user|None|ApiReply|required|
-|```POST```|```/users/<id>/unfollow```|follow one user|None|ApiReply|required|
+|```POST```|```/users/<id>/follow```|follow one user|None|ApiReply|required|
+|```POST```|```/users/<id>/unfollow```|unfollow one user|None|ApiReply|required|
 
 ### Models
 
