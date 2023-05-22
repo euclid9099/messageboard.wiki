@@ -27,6 +27,7 @@ Following are several steps each for installation and afterwards deployment
 1. import all the surrealql files into your database (all the files in the [/DB/](https://github.com/euclid9099/messageboard/tree/main/DB)). Windows users like me can find a batch-file doing this one by one for you. Linux users can at least use the order in this, maybe you can use the file itself too.
 1. Install deno ([link](https://deno.com/manual/getting_started/installation))
 1. Install trunk ([link](https://leptos-rs.github.io/leptos/02_getting_started.html))
+1. Make sure you have 
 
 ### Setup
 
