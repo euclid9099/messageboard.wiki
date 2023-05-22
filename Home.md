@@ -106,7 +106,7 @@ struct ApiToken {
 ```
 
 User is the datatype of any user (really surprising).
-```rs
+```rust
 struct UserInfo {
     id: String,
     username: Option<String>,
