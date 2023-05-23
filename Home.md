@@ -1,10 +1,10 @@
-# Documentation
+# Introduction
 
 This project was done in one semester of software engineering lessons. The aim was to provide an API for _something_, with atleast the CRUD (create, read, update, delete) operations as well as a health status. Anything done with the API should be represented in some sort of persistent storage.
 
 Additionally, we should provide 2 Clients: one using [WPF](https://de.wikipedia.org/wiki/Windows_Presentation_Foundation), and another one using any web technology we want.
 
-## Tech Stack
+# Tech Stack
 
 My Tech stack was chosen based on ~~bad ideas~~ what would teach me the most.
 
@@ -16,11 +16,11 @@ One clients technology was given, as said I used WPF and C# as programming langu
 
 The other client was again very interesting. Seeing how most of my tech-stack was already written in Rust, i decided I should learn/write some rust myself. I used the new [leptos framework](https://github.com/leptos-rs/leptos), a web-framework for fine-grained reactivity, where you write in Rust. Luckily I could transfer some knowledge of react to at least the framework. Documentation was well, but (as before), there were few users asking questions on stackoverflow. Thanks to a welcoming discord server, I still found my way around.
 
-## Installation & Setup
+# Installation & Setup
 
 Following are several steps each for installation and afterwards deployment
 
-### Installation
+## Installation
 
 1. Clone this repo from github
 1. Install SurrealDB ([link](https://surrealdb.com/install))
@@ -29,7 +29,7 @@ Following are several steps each for installation and afterwards deployment
 1. Install trunk ([link](https://leptos-rs.github.io/leptos/02_getting_started.html))
 1. Install Visual Studio with .NET desktop development workload ([link](https://learn.microsoft.com/en-us/visualstudio/get-started/csharp/tutorial-wpf?view=vs-2022))
 
-### Setup
+## Setup
 
 1. start up SurrealDB (```surreal start --log trace --user <root> --pass <root> file:mydatabase.db```)
 1. in [/server/helper.ts](https://github.com/euclid9099/messageboard/blob/main/server/helper.ts), change the db_url field to your db adress.
@@ -40,7 +40,7 @@ Following are several steps each for installation and afterwards deployment
 1. in [/WPFClient/WPFClient/MainWindow.xaml.cs](https://github.com/euclid9099/messageboard/blob/main/WPFClient/WPFClient/MainWindow.xaml.cs), change api to your API adress.
 1. launch the WPF client
 
-## Usage
+# Usage
 
 Once launched, you can use the WPF-client directly as windows executable. This client allows you to login, read posts and create posts. You can also like or dislike posts, and reload them at any time to show acurate impression-ratings or edited posts.
 
@@ -52,7 +52,7 @@ Most importantly, you can again view posts made by other users. There is also a 
 
 the webclient also shows users. If you are logged in, you will see a tab "self" in your navigation bar. This leads to your own user. Even if not, you can click on any author of a post - these are links - and it will take you to their user page. Every user has a profile picture (link which has to end in one of the common image format extensions), an about me (limited to 250 characters) as well as followers and people they themselves are following. If you are logged in and viewing your own page, you can edit both profile picture and about text. Even when viewing some stranger, any logged in user can click a button to follow them.
 
-### API
+## API
 
 |Method|url|notes|body|response|Authorization (Token)|
 |-|-|-|-|-|-|
@@ -77,7 +77,7 @@ the webclient also shows users. If you are logged in, you will see a tab "self" 
 |```POST```|```/users/<id>/follow```|follow one user|None|ApiReply|required|
 |```POST```|```/users/<id>/unfollow```|unfollow one user|None|ApiReply|required|
 
-### Models
+## Models
 
 ApiReply describes any reply from the API. message is either "ok" or "error". Depending on message, either content or error will be set.
 ```rs
@@ -134,7 +134,7 @@ struct Post {
 }
 ```
 
-## Results
+# Results
 
 In total I was quite satisfied with my results. While the final results was not too overwhelming (especially in terms of design, truly not an artist), there were a lot of things I learned with this project. I am especially happy with having used SurrealDB. I like many concepts, and the functionality it provides all around. If possible, I'd like to work with it again in the future. There were also no big issues with any other of my components. I liked working with deno, for it has several nice security points, and native TypeScript support. Leptos is really fancy too, with how fast it (claims to be) is, and also some similiarities to other web-frameworks. I also wanted to use rust for quite some time, since it's a continiuously rising language, and most loved since many years.
 
